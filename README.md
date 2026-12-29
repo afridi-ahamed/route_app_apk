@@ -63,4 +63,4 @@ Open the [Issues](https://github.com/afridi-ahamed/route_app_apk/issues) page, c
 
 ---
 
-Designed and built by **Afrid Ahamed**, Webillusion.Studio
+Designed and built by **Afrid Ahamed**, Webastro.Studio
